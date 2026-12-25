@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+.env.*
+
+# Database
+data/chatbot.db
+data/*.db
+
+# Vector Database (FAISS)
+data/faiss_db/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Credentials
+token.json
+credentials.json

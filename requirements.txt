@@ -1,0 +1,26 @@
+#Load dotenv
+dotenv
+
+#Langchain LLM Model
+langchain-ollama
+langchain-groq
+langchain-google-genai
+
+#Core langchain package
+langchain-core
+langchain-community
+langchain-text-splitters
+
+#Langchain tools
+langchain-tavily
+
+#Langgraph Package
+langgraph
+langgraph-checkpoint-sqlite
+
+#Streamlit for frontend
+streamlit
+
+#Rag package
+pypdf
+faiss-cpu
